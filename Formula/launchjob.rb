@@ -1,16 +1,20 @@
 class Launchjob < Formula
+  arch = on_arch_conditional arm: "arm64", intel: "amd64"
+
   desc "Schedule commands and Claude Code prompts with launchd"
   homepage "https://github.com/ken-tunc/launchjob"
+  # .github/workflows/launchjob.yml updates the version and both checksums.
+  url "https://github.com/ken-tunc/launchjob/releases/download/v0.1.0/launchjob-darwin-#{arch}.tar.gz"
+  sha256 on_arch_conditional(
+    arm:   "0000000000000000000000000000000000000000000000000000000000000000",
+    intel: "0000000000000000000000000000000000000000000000000000000000000000",
+  )
   license "MIT"
-  head "https://github.com/ken-tunc/launchjob.git", branch: "main"
 
-  depends_on "go" => :build
   depends_on :macos
 
-  deny_network_access!
-
   def install
-    system "go", "build", *std_go_args
+    bin.install "launchjob"
   end
 
   def caveats
