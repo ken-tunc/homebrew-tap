@@ -6,8 +6,8 @@ class Launchjob < Formula
   # .github/workflows/launchjob.yml updates the version and both checksums.
   url "https://github.com/ken-tunc/launchjob/releases/download/v0.1.0/launchjob-darwin-#{arch}.tar.gz"
   sha256 on_arch_conditional(
-    arm:   "0000000000000000000000000000000000000000000000000000000000000000",
-    intel: "0000000000000000000000000000000000000000000000000000000000000000",
+    arm:   "6bc3d25917968e74a9ce9a6f734f2dee80e730aabdf2a06ae467f718a074a05e",
+    intel: "aafd61ac9028ba3358147d0648aa5f6e34a6ee9e5e051901af11a84c8636ea80",
   )
   license "MIT"
 
