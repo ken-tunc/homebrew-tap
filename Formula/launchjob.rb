@@ -4,10 +4,10 @@ class Launchjob < Formula
   desc "Schedule commands and Claude Code prompts with launchd"
   homepage "https://github.com/ken-tunc/launchjob"
   # .github/workflows/launchjob.yml updates the version and both checksums.
-  url "https://github.com/ken-tunc/launchjob/releases/download/v0.2.0/launchjob-darwin-#{arch}.tar.gz"
+  url "https://github.com/ken-tunc/launchjob/releases/download/v0.3.0/launchjob-darwin-#{arch}.tar.gz"
   sha256 on_arch_conditional(
-    arm:   "dfc274476cce616d6f9e7571599b47be8317d2e133f635fb0f150c8a0e3cf82f",
-    intel: "27f44d3bd7d58f8205efba399904ff09443e6cac19ea2e0784fcf1feeaf80de9",
+    arm:   "79ce6cae0036dcf15052cbc2d533f5027dc7aec2672f0785bc10a6a94931e2b8",
+    intel: "99bd9de5abe9535200f5b81a0077742e83ea489f1923d1c87cee6396fec01c5c",
   )
   license "MIT"
 
